@@ -28,33 +28,22 @@ Yes
 
 Please get latest code via git pull
 
-`sudo su`
-
-`cd /var/www/html/admin/`
-`git pull mod master`
-
-`cd /opt/pihole/`
-`mv webpage.sh webpage.sh.mod`
-`wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh`
+> cd /var/www/html/admin/ 
+> git pull mod master   
+> cd /opt/pihole/ mv
+> wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
 
 **I don’t want this , I want to go back to the original version .**
 
 If you have followed all instructions correctly , the code below will revert all the changes you have done .
 
-`# REVERT BACK TO ORIGINAL`
-`# Note this will revert all changes including you speedtest data saved`
-`# Will work only If you have followed all instructions exactly`
+> cd /var/www/html/ 
+> sudo su 
+> git reset --hard origin/master 
+> cd /opt/pihole/ 
+> mv webpage.sh.org webpage.sh
 
-`cd /var/www/html/`
-`sudo su`
-
-`git reset --hard origin/master`
-
-`cd /opt/pihole/`
-`mv webpage.sh webpage.sh.mod`
-`mv webpage.sh.org webpage.sh`
-
-Notes
+**Notes**
 
 Uses codes from
 
