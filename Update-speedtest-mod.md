@@ -11,9 +11,9 @@ Updating speedtest mod is simple.
 
 **Get latest webpage.sh file**
 
-> cd /opt/pihole/ 
-> mv webpage.sh webpage.sh.mod 
-> wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
+`cd /opt/pihole/ `
+`mv webpage.sh webpage.sh.mod `
+`wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh`
 
 **Get latest admin from github**
 
