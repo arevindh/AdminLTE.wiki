@@ -19,13 +19,13 @@ Updating speedtest mod is simple.
 
 > cd /var/www/html/admin 
 > git checkout /var/www/html/admin/scripts/pi-hole/speedtest/speedtest.db 
-> git remote  -v
+`git remote  -v`
 
 **If git remote -v**  gives something like origin https://github.com/arevindh/AdminLTE
 
-> git pull
+`git pull`
 
 **If git remote -v**  gives something like mod https://github.com/arevindh/AdminLTE
 
-> git pull mod master
+`git pull mod master`
 
