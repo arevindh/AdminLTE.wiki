@@ -17,8 +17,8 @@ Updating speedtest mod is simple.
 
 **Get latest admin from github**
 
-> cd /var/www/html/admin 
-> git checkout /var/www/html/admin/scripts/pi-hole/speedtest/speedtest.db 
+`cd /var/www/html/admin `
+`git checkout /var/www/html/admin/scripts/pi-hole/speedtest/speedtest.db `
 `git remote  -v`
 
 **If git remote -v**  gives something like origin https://github.com/arevindh/AdminLTE
