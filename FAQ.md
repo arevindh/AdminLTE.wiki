@@ -27,21 +27,24 @@ Yes
 **The time is not not showing correctly in chart **
 
 Please get latest code via git pull
-
-> cd /var/www/html/admin/ 
-> git pull mod master   
-> cd /opt/pihole/ mv
-> wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
+```
+cd /var/www/html/admin/ 
+git pull mod master   
+cd /opt/pihole/ mv
+wget https://github.com/arevindh/pi-hole/raw/master/advanced/Scripts/webpage.sh
+```
 
 **I don’t want this , I want to go back to the original version .**
 
 If you have followed all instructions correctly , the code below will revert all the changes you have done .
 
-> cd /var/www/html/ 
-> sudo su 
-> git reset --hard origin/master 
-> cd /opt/pihole/ 
-> mv webpage.sh.org webpage.sh
+```
+cd /var/www/html/ 
+sudo su 
+git reset --hard origin/master 
+cd /opt/pihole/ 
+mv webpage.sh.org webpage.sh
+```
 
 **Notes**
 
